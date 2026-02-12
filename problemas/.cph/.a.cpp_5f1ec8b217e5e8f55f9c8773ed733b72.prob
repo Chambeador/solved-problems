@@ -1,0 +1,1 @@
+{"name":"Local: a","url":"/home/miguel/proyectos/competitiva/problemas/a.cpp","tests":[{"id":1769738675475,"input":"3\n1\n18\n998244360\n","output":"1 2 2 3 3 4 3 2\n"},{"id":1769738717907,"input":"","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/miguel/proyectos/competitiva/problemas/a.cpp","group":"local","local":true}
