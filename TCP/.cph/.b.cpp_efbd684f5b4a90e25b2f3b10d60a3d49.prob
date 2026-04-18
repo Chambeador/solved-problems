@@ -1,0 +1,1 @@
+{"name":"Local: b","url":"/home/miguel/proyectos/competitiva/TCP/b.cpp","tests":[{"id":1776485805576,"input":"1 1000000000\n1\n1000000000\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/miguel/proyectos/competitiva/TCP/b.cpp","group":"local","local":true}
