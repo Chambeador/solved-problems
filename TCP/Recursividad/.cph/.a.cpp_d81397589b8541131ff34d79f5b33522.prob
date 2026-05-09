@@ -1,0 +1,1 @@
+{"name":"Local: a","url":"/home/miguel/proyectos/competitiva/TCP/Recursividad/a.cpp","tests":[{"id":1778297905579,"input":"2","output":""},{"id":1778298158045,"input":"5\n3 2 7 4 1\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/miguel/proyectos/competitiva/TCP/Recursividad/a.cpp","group":"local","local":true}

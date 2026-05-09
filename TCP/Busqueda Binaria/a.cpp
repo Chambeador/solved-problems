@@ -26,13 +26,13 @@ void solve(){
      vector<int> arr(n); for(int i = 0; i < n; i++) cin>>arr[i];
      sort(arr.begin(), arr.end());
      int ans = arr[n/2];
-     int l = 1, r = k;
+     int l = 1, r = 1e9;
      while(l <= r){
           int m = l + (r-l)/2;
           if(f(m, arr, k) == 0){
              r = m-1;
           }else{
-             ans = max(ans, arr[n/2]+m);
+             ans = max(ans , arr[n/2]+m);
              l = m+1;
           }
      }
